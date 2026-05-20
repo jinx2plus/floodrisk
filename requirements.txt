@@ -1,0 +1,9 @@
+geopandas
+geoalchemy2
+pandas
+psycopg2-binary
+pyogrio
+pyproj
+requests
+shapely
+sqlalchemy
