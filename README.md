@@ -56,10 +56,10 @@ python src/download_vworld_to_gpkg.py `
 Upload to PostGIS:
 
 ```powershell
-$env:TARGET_DB_HOST="192.168.4.21"
+$env:TARGET_DB_HOST="IPnumbers"
 $env:TARGET_DB_PORT="5432"
-$env:TARGET_DB_NAME="tams"
-$env:TARGET_DB_USER="postgres"
+$env:TARGET_DB_NAME="****"
+$env:TARGET_DB_USER="******"
 $env:TARGET_DB_PASSWORD="YOUR_TARGET_DB_PASSWORD"
 
 python src/upload_floodrisk_to_postgis.py `
@@ -70,7 +70,6 @@ python src/upload_floodrisk_to_postgis.py `
 
 ## Notes
 
-- `MOCTLINKALL[CHUNG == 'IKSAN2']` rows are excluded from link candidates.
 - Matching is `intersects`, not nearest distance.
 - Distance columns are intentionally not created.
 - The MOCTLINKALL source table is external PostGIS data and is not included in this repository.
