@@ -1,5 +1,19 @@
 # Vworld Flood Risk to MOCTLINK
 
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+브이월드 침수위험지구 폴리곤을 수집해 국토교통부 표준 도로 링크와 교차하는 구간을 찾는 공간 처리 파이프라인입니다. 결과를 GeoPackage로 저장하고 PostGIS로 적재할 수 있습니다.
+
+<a id="english"></a>
+## Project Overview
+
+A geospatial pipeline that retrieves Vworld flood-risk polygons and intersects them with Korea’s standard road links. It exports the result as a GeoPackage and supports loading it into PostGIS.
+
+---
+
 Vworld 2D Data API의 `LT_C_UP201` 재해위험지구 중 `침수위험지구` polygon을 수집하고, PostGIS `MOCTLINKALL` 링크와 `intersects` 되는 행만 남긴 공간 데이터셋입니다.
 
 ## Contents
